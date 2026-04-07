@@ -1,7 +1,8 @@
-import QtQuick
-import QtQuick.Controls
-import QtQuick.Dialogs
-import QtQuick.Layouts
+import QtQuick 2.15
+import QtQuick.Controls	2.15
+import QtQuick.Dialogs 1.3
+import QtQuick.Layouts 1.15
+import QtQuick.Window 2.15
 
 Window {
 	width: 640
@@ -64,8 +65,8 @@ Window {
 	}
 	ColorDialog {
 		id: colorDialog
-		selectedColor: sampleColor
-		onAccepted: sampleColor = selectedColor
+		currentColor: sampleColor
+		onAccepted: sampleColor = currentColor
 	}
 	Popup {
 		id: about
